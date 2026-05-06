@@ -1,0 +1,2 @@
+class EventVoteCount < ApplicationRecord
+end
